@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jarin's Art & Style — Artwork & Fashion</title>
+  <meta name="description" content="Jarin Tasnim's art gallery and fashion aesthetic — digital art, traditional illustrations, and dressing style." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/art-style.css" />
+</head>
+<body class="art-page">
+  <div id="page-transition"></div>
+
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">Jarin ✦</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gaming.html">Gaming</a></li>
+        <li><a href="art-style.html">Art & Style</a></li>
+        <li><a href="makeup.html">Makeup</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="gaming.html">Gaming</a>
+    <a href="art-style.html">Art & Style</a>
+    <a href="makeup.html">Makeup</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="a-hero">
+    <div class="a-hero-bg">
+      <img src="assets/images/art-supplies.png" alt="Art supplies background" />
+      <div class="a-hero-overlay"></div>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="container a-hero-inner">
+      <span class="section-label reveal">Art & Fashion 🎨</span>
+      <h1 class="a-hero-title reveal reveal-delay-1">
+        Where <span class="gradient-text">Creativity</span><br>Meets Style
+      </h1>
+      <p class="a-hero-sub reveal reveal-delay-2">
+        From hand-drawn sketches to digital masterpieces — and from cozy streetwear to
+        ethereal aesthetics. This is my creative universe.
+      </p>
+      <div class="a-hero-tabs reveal reveal-delay-3">
+        <button class="tab-btn active" data-tab="art">🎨 Artwork</button>
+        <button class="tab-btn" data-tab="fashion">👗 Fashion</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ART GALLERY -->
+  <section class="section a-gallery-section" id="art">
+    <div class="container">
+      <span class="section-label reveal">My Creations</span>
+      <h2 class="a-section-h reveal reveal-delay-1">Art <span class="gradient-text">Gallery</span></h2>
+      <p class="a-section-sub reveal reveal-delay-2">Click any piece to view it up close ✨</p>
+
+      <div class="masonry-grid" id="art-masonry">
+
+        <div class="masonry-item tall reveal reveal-delay-1"
+             data-title="Ethereal Bloom" data-desc="Watercolor · 2024"
+             style="--mc1:#2d1b4e;--mc2:#6b35b0;">
+          <div class="mi-inner">
+            <div class="mi-art-bg"><span>🌸</span></div>
+            <div class="mi-overlay">
+              <span class="mi-expand">⤢ View</span>
+              <h4>Ethereal Bloom</h4>
+              <p>Watercolor · 2024</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2"
+             data-title="Neon Dreams" data-desc="Digital Art · Procreate · 2025"
+             style="--mc1:#0d2040;--mc2:#1a5080;">
+          <div class="mi-inner">
+            <div class="mi-art-bg"><span>🌙</span></div>
+            <div class="mi-overlay">
+              <span class="mi-expand">⤢ View</span>
+              <h4>Neon Dreams</h4>
+              <p>Digital Art · 2025</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-3"
+             data-title="Sakura Girl" data-desc="Pencil Sketch · 2024"
+             style="--mc1:#3d1020;--mc2:#a03060;">
+          <div class="mi-inner">
+            <div class="mi-art-bg"><span>🌺</span></div>
+            <div class="mi-overlay">
+              <span class="mi-expand">⤢ View</span>
+              <h4>Sakura Girl</h4>
+              <p>Pencil Sketch · 2024</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="masonry-item wide reveal reveal-delay-1"
+             data-title="Galaxy Portrait" data-desc="Digital Painting · 2025"
+             style="--mc1:#0a0a20;--mc2:#302080;">
+          <div class="mi-inner">
+            <div class="mi-art-bg"><span>🌌</span></div>
+            <div class="mi-overlay">
+              <span class="mi-expand">⤢ View</span>
+              <h4>Galaxy Portrait</h4>
+              <p>Digital Painting · 2025</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2"
+             data-title="Autumn Leaves" data-desc="Watercolor · 2023"
+             style="--mc1:#302000;--mc2:#906020;">
+          <div class="mi-inner">
+            <div class="mi-art-bg"><span>🍂</span></div>
+            <div class="mi-overlay">
+              <span class="mi-expand">⤢ View</span>
+              <h4>Autumn Leaves</h4>
+              <p>Watercolor · 2023</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="masonry-item tall reveal reveal-delay-3"
+             data-title="Crystal Fantasy" data-desc="Digital · Ibis Paint · 2025"
+             style="--mc1:#1a3040;--mc2:#206080;">
+          <div class="mi-inner">
+            <div class="mi-art-bg"><span>💎</span></div>
+            <div class="mi-overlay">
+              <span class="mi-expand">⤢ View</span>
+              <h4>Crystal Fantasy</h4>
+              <p>Digital · 2025</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer" hidden>
+    <button class="lb-close" id="lb-close" aria-label="Close lightbox">✕</button>
+    <div class="lb-content">
+      <div class="lb-art-display" id="lb-art-display"></div>
+      <div class="lb-info">
+        <h3 id="lb-title"></h3>
+        <p  id="lb-desc"></p>
+      </div>
+    </div>
+    <div class="lb-backdrop" id="lb-backdrop"></div>
+  </div>
+
+  <!-- FASHION SECTION -->
+  <section class="section a-fashion-section" id="fashion">
+    <div class="container">
+      <span class="section-label reveal">My Dressing Style</span>
+      <h2 class="a-section-h reveal reveal-delay-1">Fashion <span class="gradient-text">Aesthetics</span></h2>
+      <p class="a-section-sub reveal reveal-delay-2">
+        I love mixing styles — some days I'm all cozy cottagecore, other days it's sleek and modern. 🌸
+      </p>
+
+      <div class="style-moods">
+
+        <div class="mood-card reveal reveal-delay-1">
+          <div class="mood-icon" style="background:linear-gradient(135deg,#3d1a50,#9050c0);">🌙</div>
+          <h3>Dark Romantic</h3>
+          <p>Velvet tones, layered silhouettes, flowy fabrics and dramatic details.</p>
+          <div class="mood-tags">
+            <span>Velvet</span><span>Layered</span><span>Flowy</span><span>Moody</span>
+          </div>
+        </div>
+
+        <div class="mood-card reveal reveal-delay-2">
+          <div class="mood-icon" style="background:linear-gradient(135deg,#3a2040,#b06080);">🌸</div>
+          <h3>Soft Feminine</h3>
+          <p>Pastels, lace, floral prints, and everything soft and dreamy.</p>
+          <div class="mood-tags">
+            <span>Pastels</span><span>Floral</span><span>Lace</span><span>Dreamy</span>
+          </div>
+        </div>
+
+        <div class="mood-card reveal reveal-delay-3">
+          <div class="mood-icon" style="background:linear-gradient(135deg,#0d2040,#204080);">⚡</div>
+          <h3>Gamer Chic</h3>
+          <p>Oversized hoodies, graphic tees, sneakers with a cool attitude.</p>
+          <div class="mood-tags">
+            <span>Oversized</span><span>Graphic</span><span>Casual</span><span>Cool</span>
+          </div>
+        </div>
+
+        <div class="mood-card reveal reveal-delay-4">
+          <div class="mood-icon" style="background:linear-gradient(135deg,#2d3010,#808030);">🍃</div>
+          <h3>Cottagecore</h3>
+          <p>Earthy tones, floral midi-skirts, knit cardigans, and warm layering.</p>
+          <div class="mood-tags">
+            <span>Earthy</span><span>Midi</span><span>Knit</span><span>Cozy</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Style inspiration strip -->
+      <div class="style-strip reveal">
+        <div class="strip-label">Colour Palette I Love</div>
+        <div class="strip-swatches">
+          <div class="swatch" style="background:#c778f0;" title="Lavender Dream"></div>
+          <div class="swatch" style="background:#f078c7;" title="Rose Pink"></div>
+          <div class="swatch" style="background:#f9c8d9;" title="Blush"></div>
+          <div class="swatch" style="background:#d8c8f9;" title="Soft Lilac"></div>
+          <div class="swatch" style="background:#78d4f0;" title="Sky Blue"></div>
+          <div class="swatch" style="background:#f0c878;" title="Golden"></div>
+          <div class="swatch" style="background:#2a2a2a;" title="Charcoal"></div>
+          <div class="swatch" style="background:#f9f9f9;" title="Cream White"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS / MEDIUMS -->
+  <section class="section a-tools-section">
+    <div class="container">
+      <span class="section-label reveal">My Toolkit</span>
+      <h2 class="a-section-h reveal reveal-delay-1">Art <span class="gradient-text">Tools & Mediums</span></h2>
+      <div class="tools-grid">
+        <div class="tool-pill reveal reveal-delay-1">✏️ Pencil Sketching</div>
+        <div class="tool-pill reveal reveal-delay-2">🖌️ Watercolors</div>
+        <div class="tool-pill reveal reveal-delay-3">📱 Ibis Paint X</div>
+        <div class="tool-pill reveal reveal-delay-1">🎨 Procreate</div>
+        <div class="tool-pill reveal reveal-delay-2">🖊️ Ink Pens</div>
+        <div class="tool-pill reveal reveal-delay-3">🎭 Character Design</div>
+        <div class="tool-pill reveal reveal-delay-1">🌺 Floral Patterns</div>
+        <div class="tool-pill reveal reveal-delay-2">⭐ Anime Style</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-logo">Jarin ✦</div>
+      <div class="social-links">
+        <a href="#" title="Instagram">📸</a>
+        <a href="#" title="YouTube">▶️</a>
+        <a href="#" title="TikTok">🎵</a>
+      </div>
+      <p>Crafted with 💜 by Jarin Tasnim &mdash; Class 8, Bangladesh &mdash; 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/art-style.js"></script>
+</body>
+</html>

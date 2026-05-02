@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jarin's Makeup — Beauty & Glam</title>
+  <meta name="description" content="Jarin Tasnim's makeup interests — favourite looks, product picks, and beauty inspiration." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/makeup.css" />
+</head>
+<body class="makeup-page">
+  <div id="page-transition"></div>
+
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">Jarin ✦</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gaming.html">Gaming</a></li>
+        <li><a href="art-style.html">Art & Style</a></li>
+        <li><a href="makeup.html">Makeup</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="gaming.html">Gaming</a>
+    <a href="art-style.html">Art & Style</a>
+    <a href="makeup.html">Makeup</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="m-hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="m-hero-orb m-orb-1"></div>
+    <div class="m-hero-orb m-orb-2"></div>
+    <div class="m-hero-orb m-orb-3"></div>
+    <div class="container m-hero-inner">
+      <div class="m-hero-text">
+        <span class="section-label reveal">Makeup & Beauty 💄</span>
+        <h1 class="m-hero-title reveal reveal-delay-1">
+          Glam,<br><span class="gradient-text">Grace &</span><br>Everything Beautiful
+        </h1>
+        <p class="m-hero-sub reveal reveal-delay-2">
+          Makeup is my art form — every face is a canvas, every product is a brush.
+          From dewy natural to full glam, I love it all. 💕
+        </p>
+        <div class="m-hero-pills reveal reveal-delay-3">
+          <span>✨ Natural Glam</span>
+          <span>🌸 Soft Makeup</span>
+          <span>💋 Bold Lip</span>
+          <span>🌟 Full Glam</span>
+        </div>
+      </div>
+      <div class="m-hero-img-wrap reveal reveal-delay-2">
+        <div class="m-img-glow"></div>
+        <img src="assets/images/makeup-flatlay.png" alt="Makeup flat lay" class="m-hero-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKS CAROUSEL -->
+  <section class="section m-looks-section" id="looks">
+    <div class="container">
+      <span class="section-label reveal">Favourite Looks</span>
+      <h2 class="m-section-h reveal reveal-delay-1">My Go-To <span class="gradient-text">Makeup Looks</span></h2>
+      <p class="m-section-sub reveal reveal-delay-2">
+        Swipe through to see the looks I love most 💕
+      </p>
+
+      <div class="carousel-wrapper reveal reveal-delay-3">
+        <button class="carousel-btn carousel-prev" id="look-prev" aria-label="Previous look">‹</button>
+        <div class="carousel-track-wrap">
+          <div class="carousel-track" id="look-track">
+
+            <div class="look-slide">
+              <div class="look-card">
+                <div class="look-img" style="--lc1:#3a1520;--lc2:#a03060;">
+                  <span class="look-emoji">🌸</span>
+                  <div class="look-shine"></div>
+                </div>
+                <div class="look-body">
+                  <h3>Soft & Dewy</h3>
+                  <p>Glass skin base, light blush, glossy lips, and a natural brow. Perfect for school days!</p>
+                  <div class="look-products">
+                    <span>BB Cream</span><span>Blush</span><span>Lip Gloss</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="look-slide">
+              <div class="look-card">
+                <div class="look-img" style="--lc1:#2a0d30;--lc2:#7a2080;">
+                  <span class="look-emoji">✨</span>
+                  <div class="look-shine"></div>
+                </div>
+                <div class="look-body">
+                  <h3>Rose Gold Glam</h3>
+                  <p>Shimmer shadow, rose-gold highlight, defined lashes, and a nude-pink lip.</p>
+                  <div class="look-products">
+                    <span>Eyeshadow</span><span>Highlighter</span><span>Mascara</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="look-slide">
+              <div class="look-card">
+                <div class="look-img" style="--lc1:#1a0d08;--lc2:#603020;">
+                  <span class="look-emoji">💋</span>
+                  <div class="look-shine"></div>
+                </div>
+                <div class="look-body">
+                  <h3>Bold Berry Lip</h3>
+                  <p>Clean base, bold berry/mauve lip as the statement, minimal eye, sharp brows.</p>
+                  <div class="look-products">
+                    <span>Lipstick</span><span>Liner</span><span>Brow Pencil</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="look-slide">
+              <div class="look-card">
+                <div class="look-img" style="--lc1:#0d1a30;--lc2:#204070;">
+                  <span class="look-emoji">🌙</span>
+                  <div class="look-shine"></div>
+                </div>
+                <div class="look-body">
+                  <h3>Night Out Glam</h3>
+                  <p>Smoky eye, winged liner, bold lashes, contouring, and a classic nude-pink lip.</p>
+                  <div class="look-products">
+                    <span>Kohl</span><span>Eyeshadow</span><span>Foundation</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="look-slide">
+              <div class="look-card">
+                <div class="look-img" style="--lc1:#2a1020;--lc2:#804060;">
+                  <span class="look-emoji">🌺</span>
+                  <div class="look-shine"></div>
+                </div>
+                <div class="look-body">
+                  <h3>Everyday Blush</h3>
+                  <p>Sun-kissed blush draping, clear brow gel, tinted moisturizer, and a soft coral lip.</p>
+                  <div class="look-products">
+                    <span>Blush</span><span>Tinted SPF</span><span>Brow Gel</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <button class="carousel-btn carousel-next" id="look-next" aria-label="Next look">›</button>
+      </div>
+
+      <!-- Dots indicator -->
+      <div class="carousel-dots" id="look-dots"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCT PICKS -->
+  <section class="section m-products-section" id="products">
+    <div class="container">
+      <span class="section-label reveal">Must-Haves</span>
+      <h2 class="m-section-h reveal reveal-delay-1">Favourite <span class="gradient-text">Products</span></h2>
+      <p class="m-section-sub reveal reveal-delay-2">
+        Products I'm obsessed with (or saving up for 💸)
+      </p>
+
+      <div class="products-carousel-wrap reveal reveal-delay-3">
+        <button class="carousel-btn carousel-prev" id="prod-prev" aria-label="Previous product">‹</button>
+        <div class="carousel-track-wrap">
+          <div class="carousel-track" id="prod-track">
+
+            <div class="prod-slide">
+              <div class="prod-card">
+                <div class="prod-icon" style="background:linear-gradient(135deg,#3a1020,#c04070);">💄</div>
+                <h4>Matte Lipstick</h4>
+                <span class="prod-cat">Lips</span>
+                <p>Long-lasting, pigmented matte formula in nude and berry shades.</p>
+                <div class="prod-rating">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="prod-slide">
+              <div class="prod-card">
+                <div class="prod-icon" style="background:linear-gradient(135deg,#2a1540,#8040c0);">✨</div>
+                <h4>Highlighting Powder</h4>
+                <span class="prod-cat">Face</span>
+                <p>Rose gold shimmer that catches the light perfectly — my holy grail glow.</p>
+                <div class="prod-rating">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="prod-slide">
+              <div class="prod-card">
+                <div class="prod-icon" style="background:linear-gradient(135deg,#1a1530;--mc2:#504080);">🖌️</div>
+                <h4>Eyeshadow Palette</h4>
+                <span class="prod-cat">Eyes</span>
+                <p>18 shades of warm nudes, pinks, and smoky tones — endlessly versatile.</p>
+                <div class="prod-rating">★★★★☆</div>
+              </div>
+            </div>
+
+            <div class="prod-slide">
+              <div class="prod-card">
+                <div class="prod-icon" style="background:linear-gradient(135deg,#102030,#305070);">💧</div>
+                <h4>Skin Tint SPF 30</h4>
+                <span class="prod-cat">Skin</span>
+                <p>Lightweight coverage with skincare benefits — glass skin every day.</p>
+                <div class="prod-rating">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="prod-slide">
+              <div class="prod-card">
+                <div class="prod-icon" style="background:linear-gradient(135deg,#201020,#603060);">👁️</div>
+                <h4>Lengthening Mascara</h4>
+                <span class="prod-cat">Eyes</span>
+                <p>Dramatic, non-clumping lashes that frame the eyes beautifully.</p>
+                <div class="prod-rating">★★★★☆</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <button class="carousel-btn carousel-next" id="prod-next" aria-label="Next product">›</button>
+      </div>
+
+      <div class="carousel-dots" id="prod-dots"></div>
+    </div>
+  </section>
+
+  <!-- INSPIRATION MOODBOARD -->
+  <section class="section m-inspo-section" id="inspiration">
+    <div class="container">
+      <span class="section-label reveal">Beauty Moodboard</span>
+      <h2 class="m-section-h reveal reveal-delay-1">Beauty <span class="gradient-text">Inspiration</span></h2>
+      <div class="inspo-grid">
+
+        <div class="inspo-card inspo-tall reveal reveal-delay-1" style="--ic1:#3a0d20;--ic2:#a02060;">
+          <div class="inspo-inner"><span>🌹</span><div class="inspo-label">Romantic Rose</div></div>
+        </div>
+        <div class="inspo-card reveal reveal-delay-2" style="--ic1:#0d1a30;--ic2:#204080;">
+          <div class="inspo-inner"><span>🌌</span><div class="inspo-label">Midnight Glam</div></div>
+        </div>
+        <div class="inspo-card reveal reveal-delay-3" style="--ic1:#2a0d30;--ic2:#7020a0;">
+          <div class="inspo-inner"><span>💜</span><div class="inspo-label">Purple Haze</div></div>
+        </div>
+        <div class="inspo-card inspo-wide reveal reveal-delay-1" style="--ic1:#302008;--ic2:#906020;">
+          <div class="inspo-inner"><span>☀️</span><div class="inspo-label">Sun-Kissed Glow</div></div>
+        </div>
+        <div class="inspo-card reveal reveal-delay-2" style="--ic1:#201030;--ic2:#603090;">
+          <div class="inspo-inner"><span>✨</span><div class="inspo-label">Fairy Shimmer</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAUTY TIPS -->
+  <section class="section m-tips-section">
+    <div class="container">
+      <span class="section-label reveal">Jarin's Beauty Tips 💕</span>
+      <h2 class="m-section-h reveal reveal-delay-1">Beauty <span class="gradient-text">Secrets</span></h2>
+      <div class="beauty-tips-grid">
+        <div class="beauty-tip reveal reveal-delay-1">
+          <div class="bt-num">01</div>
+          <div class="bt-icon">💧</div>
+          <h4>Skincare First</h4>
+          <p>Great skin is the best base. Moisturize, use SPF, and let your natural beauty shine.</p>
+        </div>
+        <div class="beauty-tip reveal reveal-delay-2">
+          <div class="bt-num">02</div>
+          <div class="bt-icon">🎨</div>
+          <h4>Less is More</h4>
+          <p>Pick one feature to highlight — smoky eyes OR bold lip, not both at once for daytime.</p>
+        </div>
+        <div class="beauty-tip reveal reveal-delay-3">
+          <div class="bt-num">03</div>
+          <div class="bt-icon">✨</div>
+          <h4>Blend Blend Blend</h4>
+          <p>The secret to professional-looking makeup is seamless blending. Never skip it!</p>
+        </div>
+        <div class="beauty-tip reveal reveal-delay-4">
+          <div class="bt-num">04</div>
+          <div class="bt-icon">🌸</div>
+          <h4>Experiment Freely</h4>
+          <p>Makeup is art — there are no rules! Try new looks, colours, and techniques.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-logo">Jarin ✦</div>
+      <div class="social-links">
+        <a href="#" title="Instagram">📸</a>
+        <a href="#" title="YouTube">▶️</a>
+        <a href="#" title="TikTok">🎵</a>
+      </div>
+      <p>Crafted with 💜 by Jarin Tasnim &mdash; Class 8, Bangladesh &mdash; 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/makeup.js"></script>
+</body>
+</html>
